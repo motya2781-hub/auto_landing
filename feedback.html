@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AutoParts Finder — Обратная связь</title>
+<style>
+  body { font-family: -apple-system, sans-serif; max-width: 480px; margin: 40px auto; padding: 0 16px; }
+  label { display: block; margin-top: 16px; font-weight: 600; }
+  input, select, textarea { width: 100%; padding: 10px; margin-top: 6px; font-size: 16px; box-sizing: border-box; }
+  textarea { min-height: 120px; }
+  button { margin-top: 20px; padding: 12px 24px; font-size: 16px; cursor: pointer; }
+  .muted { color: #666; }
+</style>
+</head>
+<body>
+<h1>AutoParts Finder</h1>
+<p class="muted">Карта магазинов автозапчастей рядом с вами. Напишите нам — мы читаем каждое сообщение.</p>
+
+<form id="feedback">
+  <label for="type">Тема</label>
+  <select id="type">
+    <option>Ошибка в приложении</option>
+    <option>Неверные данные магазина</option>
+    <option>Проблема с авторизацией</option>
+    <option>Предложение</option>
+    <option>Другое</option>
+  </select>
+
+  <label for="email">Ваш email (необязательно)</label>
+  <input type="email" id="email" placeholder="name@example.com">
+
+  <label for="message">Сообщение</label>
+  <textarea id="message" required placeholder="Опишите проблему или предложение"></textarea>
+
+  <button type="submit">Отправить</button>
+</form>
+
+<script>
+document.getElementById('feedback').addEventListener('submit', function (e) {
+  e.preventDefault();
+  var subject = '[AutoParts Finder] ' + document.getElementById('type').value;
+  var body = document.getElementById('message').value +
+    '\n\nEmail для ответа: ' + (document.getElementById('email').value || '—');
+  location.href = 'mailto:motya2781@gmail.com?subject=' +
+    encodeURIComponent(subject) + '&body=' + encodeURIComponent(body);
+});
+</script>
+</body>
+</html>

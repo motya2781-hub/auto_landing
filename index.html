@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="AutoParts Finder — удобный сервис для автолюбителей: карта магазинов автозапчастей рядом с вами.">
+<meta name="keywords" content="автозапчасти, магазин автозапчастей, запчасти, карта, геопозиция, поиск, голосовой ввод, автомобиль, авто, навигация, ремонт">
+<title>AutoParts Finder — Карта магазинов автозапчастей рядом с вами</title>
+<style>
+  :root {
+    --bg: #0d1526;
+    --card: #16213a;
+    --teal: #2dd4bf;
+    --text: #e8edf5;
+    --muted: #9aa7bd;
+  }
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body {
+    font-family: -apple-system, "Segoe UI", sans-serif;
+    background: var(--bg);
+    color: var(--text);
+    line-height: 1.6;
+  }
+  .wrap { max-width: 720px; margin: 0 auto; padding: 0 20px; }
+  header { text-align: center; padding: 64px 0 48px; }
+  .icon {
+    width: 140px; height: 140px;
+    border-radius: 32px;
+    box-shadow: 0 8px 40px rgba(45, 212, 191, 0.25);
+  }
+  h1 { font-size: 40px; margin-top: 24px; }
+  .subtitle { font-size: 20px; color: var(--teal); margin-top: 8px; }
+  .promo {
+    background: var(--card);
+    border-left: 4px solid var(--teal);
+    border-radius: 12px;
+    padding: 20px 24px;
+    margin: 32px 0;
+    font-size: 17px;
+  }
+  h2 { font-size: 24px; margin: 40px 0 16px; color: var(--teal); }
+  p.desc { color: var(--muted); font-size: 17px; }
+  ul { list-style: none; }
+  ul li {
+    background: var(--card);
+    border-radius: 12px;
+    padding: 16px 20px;
+    margin-bottom: 12px;
+  }
+  ul li::before { content: "🔧 "; }
+  .cta {
+    display: inline-block;
+    background: var(--teal);
+    color: #0d1526;
+    font-weight: 700;
+    font-size: 17px;
+    padding: 14px 32px;
+    border-radius: 12px;
+    text-decoration: none;
+    margin: 32px 0;
+  }
+  footer {
+    text-align: center;
+    padding: 40px 0;
+    color: var(--muted);
+    font-size: 14px;
+  }
+  footer a { color: var(--teal); }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <header>
+    <img class="icon" src="icon.png" alt="Иконка AutoParts Finder — шестерёнка на метке карты">
+    <h1>AutoParts Finder</h1>
+    <p class="subtitle">Карта магазинов автозапчастей рядом с вами</p>
+  </header>
+
+  <p class="promo">Найдите ближайший магазин автозапчастей в один клик! Карта в реальном времени и подбор точек продаж под ваш автомобиль — всё, что нужно для быстрого ремонта.</p>
+
+  <h2>О приложении</h2>
+  <p class="desc">AutoParts Finder — удобный сервис для автолюбителей, позволяющий быстро находить ближайшие магазины автозапчастей, сравнивать наличие нужных деталей и сохранять свои автомобили для мгновенного доступа к релевантным точкам продаж.</p>
+
+  <h2>Основные возможности</h2>
+  <ul>
+    <li>Авторизация через e‑mail — ваш профиль синхронизирован на всех устройствах</li>
+    <li>Добавление личных автомобилей: укажите марку и модель, чтобы привязать магазины, подходящие именно к вашему авто</li>
+    <li>Интерактивная карта с отмеченными точками продаж автозапчастей по всему региону</li>
+    <li>Геопозиция в реальном времени — приложение автоматически показывает ближайшие к вам магазины и их часы работы</li>
+    <li>Голосовой поиск: продиктуйте адрес, район или название магазина, и карта мгновенно отобразит результаты</li>
+    <li>Подробные карточки магазинов: контактные данные, часы работы, телефон службы поддержки и ссылка на онлайн‑каталог</li>
+    <li>Сохранение избранных точек — быстро переходите к проверенным поставщикам</li>
+  </ul>
+
+  <h2>Почему стоит выбрать AutoParts Finder</h2>
+  <ul>
+    <li><strong>Экономия времени</strong> — находите нужный магазин за несколько секунд, без необходимости просматривать десятки сайтов</li>
+    <li><strong>Точность данных</strong> — база магазинов регулярно обновляется командой проекта и проверяется на актуальность</li>
+    <li><strong>Персонализация</strong> — привязка к вашим автомобилям позволяет получать только релевантные предложения</li>
+    <li><strong>Удобство</strong> — голосовой ввод и автоматическое определение местоположения делают поиск простым даже в пути</li>
+    <li><strong>Безопасность</strong> — все пользовательские данные шифруются по современным стандартам</li>
+  </ul>
+
+  <center><a class="cta" href="feedback.html">Обратная связь</a></center>
+
+  <footer>
+    <p>AutoParts Finder · <a href="feedback.html">Написать нам</a> · <a href="privacy.html">Политика конфиденциальности</a></p>
+  </footer>
+
+</div>
+</body>
+</html>
